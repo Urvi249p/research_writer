@@ -1,0 +1,35 @@
+research_task:
+  description: >
+    Research the topic: {topic}
+
+    Gather:
+    - Important facts
+    - Definitions
+    - Context
+    - Limitations
+
+    If information is unavailable,
+    explicitly state that.
+
+  expected_output: >
+    Structured research notes.
+
+write_task:
+  description: >
+    Write a detailed article using only
+    the research provided.
+
+  expected_output: >
+    Draft article.
+
+review_task:
+  description: >
+    Review the article for:
+
+    - factual accuracy
+    - hallucinations
+    - grammar
+    - clarity
+
+  expected_output: >
+    Final polished article.
